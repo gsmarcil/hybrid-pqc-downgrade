@@ -2,13 +2,13 @@
 
 **An Exploratory Survey of the Integration Layer**
 
-Corrected research note · Version 1.3 · December 2026
+Corrected research note · December 2026
 
 Author: Rachid Marcil ([@gsmarcil](https://github.com/gsmarcil))
 
 ## Paper
 
-- [hybrid-pqc-downgrade-v1.3.pdf](hybrid-pqc-downgrade-v1.3.pdf) — the full survey (version 1.3, December 2026)
+- [hybrid-pqc-downgrade.pdf](hybrid-pqc-downgrade.pdf) — the full survey (December 2026)
 
 ## Summary
 
